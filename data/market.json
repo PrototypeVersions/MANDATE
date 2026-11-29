@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-29T12:31:32+00:00",
+  "as_of_utc": "2026-11-29T22:10:23+00:00",
   "prices": {
     "stocks": {
       "DIA": {
@@ -300,9 +300,9 @@
         "change_5d_pct": -1.92,
         "change_20d_pct": -16.85,
         "change_60d_pct": -40.42,
-        "average_20d": 0.154734,
-        "average_50d": 0.187488,
-        "average_200d": 0.196574
+        "average_20d": 0.154743,
+        "average_50d": 0.187505,
+        "average_200d": 0.196552
       },
       "AVAX": {
         "date": "2026-11-28",
