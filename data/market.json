@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-30T04:33:26+00:00",
+  "as_of_utc": "2026-11-30T08:20:50+00:00",
   "prices": {
     "stocks": {
       "DIA": {
@@ -324,21 +324,21 @@
         "change_5d_pct": 0.33,
         "change_20d_pct": -20.36,
         "change_60d_pct": -28.27,
-        "average_20d": 63611.9025,
-        "average_50d": 73318.6366,
-        "average_200d": 71606.23805
+        "average_20d": 63405.66,
+        "average_50d": 73236.0714,
+        "average_200d": 71583.80055
       },
       "DOGE": {
         "date": "2026-11-29",
         "close": 0.05744,
         "change_pct": 1.27,
         "source": "Coinbase Exchange daily candles",
-        "change_5d_pct": 3.98,
+        "change_5d_pct": 4.04,
         "change_20d_pct": -17.91,
         "change_60d_pct": -39.21,
-        "average_20d": 0.058995,
-        "average_50d": 0.070171,
-        "average_200d": 0.08049
+        "average_20d": 0.058991,
+        "average_50d": 0.070163,
+        "average_200d": 0.080489
       },
       "ETH": {
         "date": "2026-11-29",
@@ -355,14 +355,14 @@
       "LINK": {
         "date": "2026-11-29",
         "close": 9.144,
-        "change_pct": 1.2,
+        "change_pct": 1.18,
         "source": "Coinbase Exchange daily candles",
         "change_5d_pct": 3.42,
         "change_20d_pct": -14.16,
         "change_60d_pct": -36.31,
-        "average_20d": 9.23885,
-        "average_50d": 10.70306,
-        "average_200d": 10.04167
+        "average_20d": 9.2382,
+        "average_50d": 10.7024,
+        "average_200d": 10.04174
       },
       "SOL": {
         "date": "2026-11-29",
