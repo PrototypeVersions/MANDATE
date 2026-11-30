@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-30T08:20:50+00:00",
+  "as_of_utc": "2026-11-30T13:13:40+00:00",
   "prices": {
     "stocks": {
       "DIA": {
@@ -294,15 +294,15 @@
     "crypto": {
       "ADA": {
         "date": "2026-11-29",
-        "close": 0.14425,
-        "change_pct": -0.93,
+        "close": 0.14411,
+        "change_pct": -1.03,
         "source": "Coinbase Exchange daily candles",
-        "change_5d_pct": -0.08,
-        "change_20d_pct": -18.65,
-        "change_60d_pct": -41.47,
-        "average_20d": 0.153089,
-        "average_50d": 0.185411,
-        "average_200d": 0.19595
+        "change_5d_pct": -0.19,
+        "change_20d_pct": -18.73,
+        "change_60d_pct": -41.53,
+        "average_20d": 0.153074,
+        "average_50d": 0.185391,
+        "average_200d": 0.195971
       },
       "AVAX": {
         "date": "2026-11-29",
@@ -324,9 +324,9 @@
         "change_5d_pct": 0.33,
         "change_20d_pct": -20.36,
         "change_60d_pct": -28.27,
-        "average_20d": 63405.66,
-        "average_50d": 73236.0714,
-        "average_200d": 71583.80055
+        "average_20d": 63611.9025,
+        "average_50d": 73318.6366,
+        "average_200d": 71606.23805
       },
       "DOGE": {
         "date": "2026-11-29",
@@ -355,14 +355,14 @@
       "LINK": {
         "date": "2026-11-29",
         "close": 9.144,
-        "change_pct": 1.18,
+        "change_pct": 1.2,
         "source": "Coinbase Exchange daily candles",
         "change_5d_pct": 3.42,
         "change_20d_pct": -14.16,
         "change_60d_pct": -36.31,
-        "average_20d": 9.2382,
-        "average_50d": 10.7024,
-        "average_200d": 10.04174
+        "average_20d": 9.23885,
+        "average_50d": 10.70306,
+        "average_200d": 10.04167
       },
       "SOL": {
         "date": "2026-11-29",
