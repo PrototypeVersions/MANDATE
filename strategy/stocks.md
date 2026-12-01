@@ -1,6 +1,6 @@
 # Stock plan
 
-Version 2, 19 November 2026. Version 1 was written on 11 November 2026 before the first trade; version 2 adds the rules for buying back after a sale.
+Version 3, 1 December 2026. Version 1 was written on 11 November 2026 before the first trade; version 2 (19 November) added the rules for buying back after a sale; version 3 adds a rule on where sell lines may be set, after the first monthly review.
 
 ## Aim
 
@@ -17,6 +17,7 @@ Finish ahead of simply holding an S&P 500 fund, after costs, without taking much
 
 ## Selling and buying back
 
+- **Sell lines leave room for normal swings.** For any new purchase, the line that triggers a sale must sit at least 5% below the purchase price, or be the 200-day average if that is lower. A 50-day average that sits a few percent under the price is too close: the November sale of the equal-weight fund was set off by an ordinary dip and cost about $8. Lines already written for current holdings are not changed.
 - **A broken line means a sale, with no second chances.** When a holding ends a day below the line written for it, the next decision sells it. The line is not moved after the fact.
 - **Buying back needs a clear signal, not one good morning.** After the S&P 500 fund is sold for ending below its 200-day average, it is bought back when it ends two trading days in a row at least 1% above that average. This stops the account paying fees to step in and out when the price hovers around the line.
 - **Cash still has an end date.** Cash above a quarter of the account must have a written date by which it goes back into the market even if no signal comes. The date stands unless a later decision gives a stated reason to change it.
