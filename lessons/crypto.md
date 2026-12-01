@@ -1,3 +1,8 @@
 # Lessons so far
 
-Nothing yet. The first review is due at the start of December 2026.
+First review, 1 December 2026, covering 11 to 30 November. The account ended November at $988.30, down 1.2%. The same $1,000 held in bitcoin was worth $805.38, down 19.5%. One month and one round trip are far too little to prove skill; treat these as working notes.
+
+- **1 Dec 2026. Cutting quickly when a stated level broke did most of the work.** The $250 bitcoin purchase (filled near $71,400) was sold the next day near $68,200 when bitcoin fell through the $72,000 level set in advance, for a loss of about $12. Bitcoin then fell to about $55,000. The rule was written before the fall and followed without hesitation, so the outcome came from the reasoning, though the size of the fall that followed was luck.
+- **1 Dec 2026. Buying while the shorter trend is down, on the hope that a long-term average will hold, cost money.** The opening purchase was made at the 200-day average while bitcoin was below its 20-day and 50-day averages. The average did not hold. Next time, wait for the short trend to turn rather than betting on a support line.
+- **1 Dec 2026. Bounces inside a downtrend faded.** Rises to about $64,000 on 23 November and above $62,000 on 27 November both gave way within a day. Requiring two UTC days above a level, plus money returning to the US bitcoin funds, kept the account from buying either one. This rule has not yet been tested by a real recovery, which is when it will cost something.
+- **1 Dec 2026. Stated buy-back conditions belong in the plan, not only in daily notes.** They were carried from one decision to the next by hand; version 3 of the plan writes them down.
