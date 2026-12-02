@@ -803,5 +803,25 @@
     "orders": [],
     "first_seen_utc": "2026-12-02T13:12:23+00:00",
     "status": "recorded"
+  },
+  {
+    "id": "crypto-20261202-2215",
+    "portfolio": "crypto",
+    "decided_at_utc": "2026-12-02T22:15:00+00:00",
+    "model": "Claude",
+    "summary": "No orders today: bitcoin's rebound faded back to about $59,500, it is still below its 20-day average of about $62,000, and the US bitcoin funds have now lost money for ten trading days running, so none of the conditions for buying back is met and the account stays in cash.",
+    "thesis": "Where the account stands. The account is $988.30 in cash and holds no coins, 1.2% below its $1,000 start. A plain $1,000 bitcoin holding bought on 11 November was worth $806.55 at the end of 1 December, so the account is about $182 ahead of simply holding bitcoin, all of it from being out of the market since 14 November.\n\nWhat happened. Bitcoin's last price of 1 December on Coinbase was $59,627, up 0.15% on the day after an overnight dip below $58,000 and a brief rise above $61,000. On Wednesday 2 December it has stayed close to $59,500 to $60,000, slightly down on the day, with ether about $1,677. Tuesday's recovery did not carry on. The US spot bitcoin funds lost a net $314 million on 1 December, the tenth trading day of withdrawals in a row, and forced selling of borrowed positions across crypto came to about $255 million over the past day. The US November jobs report is due on Friday 4 December and the Federal Reserve meets on 8 and 9 December, with a rate rise widely expected.\n\nThe trend. Using the figures for the end of 1 December, bitcoin at $59,627 is below its 20-day average ($61,983), its 50-day average ($72,311) and its 200-day average ($71,379), and is down 19.3% over 20 days and 29.4% over 60. The 20-day average is still falling, by roughly $700 a day. Every other watched coin is below its 50-day and 200-day averages; solana and dogecoin sit right at their 20-day averages, but both are down 13% over 20 days and 37% to 39% over 60, so neither has its own reason to be bought ahead of bitcoin. Under the plan this is the lowest band, at the bottom of it while bitcoin is clearly below its 200-day average.\n\nThe buy-back steps in the plan, checked today. First step, about 10% of the account: bitcoin must end two UTC days in a row above its 20-day average (about $62,000 and falling) and the funds must report money coming in on at least two trading days. Neither half is met: bitcoin has not ended a single day above that average since mid-November, and the funds have not had a day of money coming in for two weeks. The later steps, above the 50-day average (about $72,300) and the 200-day average (about $71,400), are far away.\n\nThe case for buying, taken seriously. Fear is extreme, the funds have just had their worst month on record, and bitcoin has twice bounced off the $57,000 to $58,000 area this week, which can mark the end of a long fall. If November's lows were the bottom, waiting will cost a few percent. But nothing in the evidence has turned yet, and a rate rise next week could push the price back toward the year's low near $55,000. This view is wrong if bitcoin climbs quickly through $62,000 and keeps going, in which case the account buys back higher and gives back part of its lead.",
+    "risks": "The main risk is missing a sharp recovery: bitcoin could rise 5-10% in a few days, and the rule of waiting for two full UTC days above the 20-day average, plus money returning to the funds, means buying back later and higher. Holding cash also means the account earns nothing if prices drift sideways, though it pays no costs either.",
+    "strategy_change": "",
+    "sources": [
+      "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-314-4m-net-outflow-on-dec-1-ethereum-etfs-remain-stable",
+      "https://www.cryptotimes.io/2026/12/02/bitcoin-price-today-btc-60k-liquidations-etf-outflows/",
+      "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026",
+      "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
+    ],
+    "orders": [],
+    "first_seen_utc": "2026-12-02T22:10:35+00:00",
+    "status": "recorded"
   }
 ]
