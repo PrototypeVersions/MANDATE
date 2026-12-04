@@ -95,6 +95,12 @@
       "equity": 970.99,
       "benchmark": 972.85,
       "cash": 827.09
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 973.23,
+      "benchmark": 958.24,
+      "cash": 827.09
     }
   ],
   "crypto": [
