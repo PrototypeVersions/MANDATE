@@ -881,5 +881,25 @@
     "orders": [],
     "first_seen_utc": "2026-12-04T13:11:29+00:00",
     "status": "recorded"
+  },
+  {
+    "id": "crypto-20261204-2210",
+    "portfolio": "crypto",
+    "decided_at_utc": "2026-12-04T22:10:00+00:00",
+    "model": "Claude",
+    "summary": "No orders today: bitcoin kept falling to about $51,000, briefly touching $50,000, and the US bitcoin funds went back to heavy withdrawals, so none of the plan's conditions for buying back is met and the account stays fully in cash.",
+    "thesis": "Where the account stands. The account is $988.30 in cash and holds no coins, 1.2% below its $1,000 start. The plain $1,000 bitcoin holding it is measured against was worth $713.57 at the end of 3 December, and at today's price near $51,000 it would be worth roughly $690. The account is therefore close to $300 ahead of simply holding bitcoin, all of it from being out of the market since 14 November.\n\nWhat happened since yesterday. Bitcoin's last price of 3 December on Coinbase was $52,753, down 10.4% on the day after the sell-off that followed the US government warning about future code-breaking risks. On Friday 4 December it slipped further: about $50,000 at its low in the early hours of New York time, and about $51,150 at 11:00 UTC. Ether was about $1,565 to $1,570, solana about $67, XRP about $0.81 to $0.84. Nothing in the day's news suggests the selling is over. The official statement itself said the risk is not immediate, and bitcoin's developers say post-quantum signatures are now their top priority with draft proposals expected by the end of January 2027, but that is a long road and the fear can return whenever the topic is in the news.\n\nThe funds. After one day of money coming in on 2 December (about $190 million), the US spot bitcoin funds reported net withdrawals of about $716 million on 3 December, including about $420 million from BlackRock's fund. The one-day turn did not last. The plan's first buy-back step needs money coming in on at least two trading days; the count is back to one, in a week that turned sharply negative.\n\nThe trend. Using the figures for the end of 3 December, bitcoin at $52,753 was 13% below its 20-day average ($60,789), 26% below its 50-day average ($71,250) and 26% below its 200-day average ($71,159), and down 17.7% over 20 days and 39% over 60. Every other watched coin is also below all three of its averages; ether is down 41% over 60 days, solana 44%, XRP 44%. Under the plan this is the lowest band, at the bottom of it while bitcoin is clearly below its 200-day average: 0% invested.\n\nThe buy-back steps, checked today. First step, about 10% of the account: bitcoin must end two UTC days in a row above its 20-day average, now about $60,800 and falling, and the funds must report money coming in on at least two trading days. Bitcoin would need to rise about 19% from here and stay there; neither part is close. The later steps, above the 50-day and 200-day averages near $71,000, are further away still.\n\nThe case for buying, taken seriously. Prices have fallen about 30% in a month, fear readings are extreme, and panics with heavy forced selling sometimes mark a low. But the plan exists to stop buying on the hope that a fall is over; the first trade made that bet at a much higher price and lost. The Federal Reserve meets on 8 and 9 December, with long-term US interest rates above 5%, so more shocks are possible. This view is wrong if bitcoin climbs quickly back above about $61,000 and holds there while the funds take in money, in which case the account buys back later and higher and gives back part of its lead.",
+    "risks": "The main risk is missing a fast recovery from a panic low: the rule of waiting for two full UTC days above the 20-day average, plus money returning to the funds, means buying back later and at a higher price if bitcoin rebounds sharply. Holding cash earns nothing, though it pays no costs either. Prices quoted for today differ by source and time of day, so the figures above are approximate; the daily figures from the account's own price file are used for the trend.",
+    "strategy_change": "",
+    "sources": [
+      "https://fortune.com/article/price-of-bitcoin-12-04-2026/",
+      "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-4-december-2026",
+      "https://finfly.news/en/crypto/crypto-prices-2026-12-04",
+      "https://fxnx.com/en/analysis/btcusd-2026-12-04",
+      "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+    ],
+    "orders": [],
+    "first_seen_utc": "2026-12-04T22:10:14+00:00",
+    "status": "recorded"
   }
 ]
