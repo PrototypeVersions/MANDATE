@@ -76,7 +76,7 @@
       "starting_cash": 1000,
       "cash": 988.2965344061649,
       "positions": {},
-      "last_bar_date": "2026-12-06",
+      "last_bar_date": "2026-12-07",
       "benchmark": {
         "symbol": "BTC",
         "units": 0.013526742301897139,
@@ -84,7 +84,7 @@
         "start_price": 73927.63
       },
       "equity": 988.3,
-      "benchmark_value": 627.51
+      "benchmark_value": 641.16
     }
   }
 }
