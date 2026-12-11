@@ -1,27 +1,8 @@
 {
-  "last_run_utc": "2026-12-11T10:28:09+00:00",
-  "ok": false,
-  "errors": [
-    "stocks RSP: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks SPY: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks: books not advanced, missing prices for RSP, SPY"
-  ],
-  "warnings": [
-    "stocks DIA: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks EEM: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks EFA: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks GLD: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks IEF: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks IWM: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks QQQ: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks SGOV: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks SMH: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks TLT: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks VTI: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks XLB: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks XLC: HTTPError: HTTP Error 429: Too Many Requests",
-    "stocks XLE: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
+  "last_run_utc": "2026-12-11T10:59:34+00:00",
+  "ok": true,
+  "errors": [],
+  "warnings": [],
   "decisions_recorded": 51,
   "new_decisions_this_run": 0
 }
