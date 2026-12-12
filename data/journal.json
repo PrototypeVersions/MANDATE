@@ -1167,5 +1167,23 @@
     "orders": [],
     "first_seen_utc": "2026-12-11T22:10:14+00:00",
     "status": "recorded"
+  },
+  {
+    "id": "crypto-20261212-2209",
+    "portfolio": "crypto",
+    "decided_at_utc": "2026-12-12T22:09:00+00:00",
+    "model": "Claude",
+    "summary": "No orders today: bitcoin steadied around $47,500 on Saturday, but it is still about 12% below its 20-day average, and the US bitcoin funds lost money on both Thursday and Friday, so neither half of the first buy-back step is met and the account stays fully in cash.",
+    "thesis": "Where the account stands. The account is $988.30 in cash and holds no coins, 1.2% below its $1,000 start. The plain $1,000 bitcoin holding it is measured against was worth $634.87 at the last price of 11 December ($46,935), so the account is about $353 ahead. All of that lead comes from being out of the market since 14 November.\n\nWhat happened today. Bitcoin recovered from Friday's dip near $45,900 and spent Saturday around $47,500, up about 1-2% on the day in thin weekend trading. Nothing new came from the US central bank or the stock market, which is shut for the weekend; the pressure from Wednesday's rate rise, the signal of more rises in 2027 and this week's sell-off in technology and chip shares is still there. Ether is near $1,450 and the other watched coins have also been flat, with every one of them below its 20-day, 50-day and 200-day averages.\n\nThe funds. The US spot bitcoin funds took in about $810 million from Monday 7 to Wednesday 9 December, then lost $41 million on Thursday and $197 million on Friday. December is now about $805 million out over nine trading days: four days of money coming in and five of money going out. The three-day burst of buying earlier in the week has not lasted, so the fund half of the first step is no longer being met in any recent sense.\n\nThe trend. Bitcoin's last price of 11 December ($46,935) was 14% below its 20-day average ($54,332), 29% below its 50-day ($65,666) and 33% below its 200-day ($69,975). It was up 1% over five days but down 22% over 20 days and 43% over 60. The 20-day average keeps falling by roughly $600-$700 a day as high November prices drop out, so it should be near $53,600 at the end of today, about 12-13% above the current price. Under the plan this is the lowest band, at the bottom of it while bitcoin is clearly below its 200-day average: 0% invested.\n\nWhy not buy. Saturday's small gain is a pause inside the fall, not a turn: the rebound from about $41,000 stalled below $51,000 on Wednesday, and the funds have gone back to selling. There is no specific reason to buy any other coin. This view is wrong if bitcoin ends two UTC days in a row above its 20-day average (likely somewhere around $50,000-$53,000 over the next week or two as that average keeps falling) while the funds take in money on at least two trading days; then the first step of about 10% of the account is bought, most likely in bitcoin alone.",
+    "risks": "A sharp rebound could carry bitcoin above its fast-falling 20-day average within days, so the account would buy back higher or miss the start of a recovery. Because that average is falling quickly, the price test may be met while the longer trend is still down, and a first step could then be caught by another fall. Weekend trading is thin, so Saturday's price says little about where Monday's money will go. While the account is in cash, the only cost of being wrong is missing a recovery.",
+    "strategy_change": "",
+    "sources": [
+      "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+      "https://www.digitaltoday.co.kr/en/view/136278/bitcoin-hovers-around-47500-tesla-plunge-dents-sentiment",
+      "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    ],
+    "orders": [],
+    "first_seen_utc": "2026-12-12T22:09:48+00:00",
+    "status": "recorded"
   }
 ]
