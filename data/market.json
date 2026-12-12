@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-12T06:29:21+00:00",
+  "as_of_utc": "2026-12-12T10:39:23+00:00",
   "prices": {
     "stocks": {
       "DIA": {
@@ -301,8 +301,8 @@
         "change_20d_pct": -13.26,
         "change_60d_pct": -46.25,
         "average_20d": 0.137909,
-        "average_50d": 0.162695,
-        "average_200d": 0.188868
+        "average_50d": 0.162687,
+        "average_200d": 0.188859
       },
       "AVAX": {
         "date": "2026-12-11",
@@ -313,8 +313,8 @@
         "change_20d_pct": -13.52,
         "change_60d_pct": -43.95,
         "average_20d": 6.15465,
-        "average_50d": 7.34446,
-        "average_200d": 7.667785
+        "average_50d": 7.3443,
+        "average_200d": 7.667635
       },
       "BTC": {
         "date": "2026-12-11",
@@ -325,8 +325,8 @@
         "change_20d_pct": -21.89,
         "change_60d_pct": -42.58,
         "average_20d": 54332.1375,
-        "average_50d": 65665.3386,
-        "average_200d": 69975.437
+        "average_50d": 65665.502,
+        "average_200d": 69975.49655
       },
       "DOGE": {
         "date": "2026-12-11",
@@ -335,10 +335,10 @@
         "source": "Coinbase Exchange daily candles",
         "change_5d_pct": -3.49,
         "change_20d_pct": -14.23,
-        "change_60d_pct": -42.36,
+        "change_60d_pct": -42.41,
         "average_20d": 0.053207,
-        "average_50d": 0.062883,
-        "average_200d": 0.077191
+        "average_50d": 0.062877,
+        "average_200d": 0.077188
       },
       "ETH": {
         "date": "2026-12-11",
@@ -349,8 +349,8 @@
         "change_20d_pct": -13.87,
         "change_60d_pct": -40.72,
         "average_20d": 1573.8985,
-        "average_50d": 1892.3344,
-        "average_200d": 2061.69725
+        "average_50d": 1892.325,
+        "average_200d": 2061.69525
       },
       "LINK": {
         "date": "2026-12-11",
@@ -361,8 +361,8 @@
         "change_20d_pct": -15.91,
         "change_60d_pct": -42.67,
         "average_20d": 8.3516,
-        "average_50d": 9.61722,
-        "average_200d": 9.933995
+        "average_50d": 9.6166,
+        "average_200d": 9.93373
       },
       "SOL": {
         "date": "2026-12-11",
@@ -373,8 +373,8 @@
         "change_20d_pct": -18.34,
         "change_60d_pct": -45.76,
         "average_20d": 66.1205,
-        "average_50d": 78.747,
-        "average_200d": 86.1392
+        "average_50d": 78.7468,
+        "average_200d": 86.13915
       },
       "XRP": {
         "date": "2026-12-11",
@@ -385,8 +385,8 @@
         "change_20d_pct": -16.77,
         "change_60d_pct": -42.25,
         "average_20d": 0.867305,
-        "average_50d": 1.030168,
-        "average_200d": 1.187666
+        "average_50d": 1.030164,
+        "average_200d": 1.187665
       }
     }
   }
