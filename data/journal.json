@@ -1310,8 +1310,16 @@
         "side": "SELL",
         "symbol": "XLV",
         "reason": "Ended Tuesday at $175.89, below the $176 sell line written for it; the plan sells with no second chance.",
-        "status": "pending",
-        "pct": 100.0
+        "status": "filled",
+        "pct": 100.0,
+        "fill": {
+          "date": "2026-12-16",
+          "price": 173.98297232055666,
+          "units": 0.7883737651828093,
+          "usd": 137.16,
+          "fee": 0.1372,
+          "realized_pnl": -13.12
+        }
       }
     ],
     "first_seen_utc": "2026-12-16T13:10:34+00:00",

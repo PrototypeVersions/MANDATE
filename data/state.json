@@ -66,42 +66,34 @@
   "portfolios": {
     "stocks": {
       "starting_cash": 1000,
-      "cash": 226.4922972993839,
+      "cash": 363.51874465447156,
       "positions": {
-        "XLV": {
-          "units": 0.7883737651828093,
-          "cost": 150.15,
-          "opened": "2026-11-12",
-          "price": 175.88999938964844,
-          "price_date": "2026-12-15",
-          "value": 138.67
-        },
         "RSP": {
           "units": 1.52440305912162,
           "cost": 330.33,
           "opened": "2026-12-10",
-          "price": 207.44000244140625,
-          "price_date": "2026-12-15",
-          "value": 316.22
+          "price": 208.9600067138672,
+          "price_date": "2026-12-16",
+          "value": 318.54
         },
         "SPY": {
           "units": 0.3758775686768598,
           "cost": 270.27,
           "opened": "2026-12-10",
-          "price": 688.5700073242188,
-          "price_date": "2026-12-15",
-          "value": 258.82
+          "price": 696.1500244140625,
+          "price_date": "2026-12-16",
+          "value": 261.67
         }
       },
-      "last_bar_date": "2026-12-15",
+      "last_bar_date": "2026-12-16",
       "benchmark": {
         "symbol": "SPY",
         "units": 1.3161185033100382,
         "start_date": "2026-11-11",
         "start_price": 759.81
       },
-      "equity": 940.2,
-      "benchmark_value": 906.24
+      "equity": 943.73,
+      "benchmark_value": 916.22
     },
     "crypto": {
       "starting_cash": 1000,
