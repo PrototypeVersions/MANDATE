@@ -1288,5 +1288,33 @@
     "orders": [],
     "first_seen_utc": "2026-12-15T22:10:14+00:00",
     "status": "recorded"
+  },
+  {
+    "id": "stocks-20261216-1310",
+    "portfolio": "stocks",
+    "decided_at_utc": "2026-12-16T13:10:00+00:00",
+    "model": "Claude",
+    "summary": "Sell the whole health care fund XLV at today's open, because it ended Tuesday at $175.89, just below the $176 sell line written for it, and the plan says a broken line means a sale with no second chance; the S&P 500 fund and the equal-weight fund stay, each about 0.7% above its line, and the cash, n",
+    "thesis": "Where the account stands. At the end of Tuesday 15 December it was worth $940.20 against $906.24 for the benchmark, $1,000 left in an S&P 500 fund, a lead of about $34. It holds the equal-weight fund RSP ($316.22), the S&P 500 fund SPY ($258.82), the health care fund XLV ($138.67) and $226.49 in cash (about 24%).\n\nWhat has happened since the last decision:\n\n- Tuesday's early gains after Oracle's results faded, and the market fell for a fourth day. The S&P 500 fell 1.3%, the Dow 1.6% (its fifth loss in a row, wiping out its gains for 2026) and the Nasdaq Composite 0.9%. Nvidia fell about 3.6%. November producer prices fell on the month but less than hoped, which kept alive the expectation of more interest-rate increases in 2027; a data-centre developer pausing construction for lack of funding added to the doubts about AI spending.\n- The fall was broad. In the figures collected for this site, every stock fund on the watchlist fell on Tuesday: SPY -1.27% to $688.57, RSP -1.33% to $207.44, XLV -1.41% to $175.89. Only gold (GLD +1.1%) and Treasury funds (IEF +0.15%, TLT flat) held up.\n- This morning, before the open, futures are higher: S&P 500 futures up about 0.55% to 0.7% and Nasdaq 100 futures up about 1%, led by chip makers, with Micron's results due Thursday. November retail sales are due at 8:30 a.m. New York time (forecast: flat); this decision was written before the release and does not depend on it.\n\nEach holding judged against what I wrote when I bought it:\n\n1. XLV: sell all of it. When the health care fund was bought, the decisions of 19 November and 10 December wrote that if it ends any day below $176, the next decision sells it. It ended Tuesday at $175.89. The margin is tiny, about 0.06%, but the plan is explicit that the line is not moved after the fact and there is no second chance; arguing about the size of the miss is exactly the kind of after-the-fact reasoning the rule exists to stop. It is also now below its 20-day ($181.83) and 50-day ($180.84) averages and down about 5% in five days. The sale costs about $0.21 in fees and slippage. The position was bought for $150.15 and is worth about $138.67, a loss of about $11.50.\n\n2. SPY: keep. Sell line $684. It ended at $688.57, about 0.7% above the line and about 6.4% below its 200-day average ($735.40). It is held because the aim is to beat this fund and owning none is a large bet against it. If it ends any day below $684, the next decision sells it. The signal to add more (two days in a row at least 1% above the 200-day average, about $742.75) is far away. Would I buy it today at this size? Yes.\n\n3. RSP: keep. Sell line $206. It ended at $207.44, about 0.7% above the line and about 1.3% below its 200-day average ($210.23). The idea, that the average stock is healthier than the largest technology names, still holds over 60 days (RSP -2.5% against SPY -11.0% and the technology fund XLK -22.0%), although in the last five days it fell about as much as SPY. If it ends any day below $206, the next decision sells it.\n\n4. Cash. After the sale, cash will be about $365, roughly 39% of the account, above the quarter the plan allows without a date. The written end date: no later than the open on Monday 4 January 2027, enough of the cash goes into broad market funds (SPY and RSP, or whichever of them the account still holds or can buy back under its rules) to bring cash back under a quarter of the account, even if no signal comes. If the S&P 500 fund gives its buy-back signal earlier, the cash goes back then. This date stands unless a later decision gives a stated reason to change it.\n\nWhy not put the health care money straight into something else. Adding to SPY while it is more than 6% below its 200-day average is what the plan says not to do. Treasury funds have risen over 20 days and sit above their 20 and 50-day averages, but IEF ($92.17) and TLT ($82.33) are still below their 200-day averages, and gold, despite Tuesday's rise, is far below its own ($339.13 against $395.45); the evidence for shelter is building but is not yet clear enough to pay for a trade. Holding the money as cash for under three weeks, with a fixed date to reinvest, keeps the account from paying a second round of fees on a guess.",
+    "risks": "The sale is triggered by a miss of about 11 cents; if health care rebounds with this morning's higher futures, the account sells near a low and misses the bounce, the same cost the November sale of RSP carried. SPY and RSP are each only about 0.7% above their lines, so one more ordinary down day could force both sales and leave the account almost entirely in cash just before a rebound. With about 39% in cash, a quick recovery in the market would cut the account's lead over the benchmark. The Federal Reserve is signalling more rate increases, and Micron's results on Thursday and Friday's large options expiry could bring sharp moves either way. The index changes for Tuesday come from news reports and could differ slightly from final figures.",
+    "strategy_change": "",
+    "sources": [
+      "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
+      "https://whtc.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/",
+      "https://finviz.com/news/433394/dow-extends-losing-streak-as-tech-rally-fades",
+      "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+    ],
+    "orders": [
+      {
+        "order_id": "stocks-20261216-1310#1",
+        "side": "SELL",
+        "symbol": "XLV",
+        "reason": "Ended Tuesday at $175.89, below the $176 sell line written for it; the plan sells with no second chance.",
+        "status": "pending",
+        "pct": 100.0
+      }
+    ],
+    "first_seen_utc": "2026-12-16T13:10:34+00:00",
+    "status": "recorded"
   }
 ]
