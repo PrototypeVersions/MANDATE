@@ -1,22 +1,22 @@
 {
-  "as_of_utc": "2026-12-17T01:51:26+00:00",
+  "as_of_utc": "2026-12-17T03:34:22+00:00",
   "prices": {
     "stocks": {
       "DIA": {
         "date": "2026-12-16",
-        "close": 479.43,
+        "close": 479.42999267578125,
         "change_pct": 0.39,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -5.55,
         "change_20d_pct": -5.5,
         "change_60d_pct": -7.45,
-        "average_20d": 498.506498,
+        "average_20d": 498.506497,
         "average_50d": 511.281597,
-        "average_200d": 508.0518
+        "average_200d": 508.051799
       },
       "EEM": {
         "date": "2026-12-16",
-        "close": 55.85,
+        "close": 55.849998474121094,
         "change_pct": 1.93,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -5.34,
@@ -28,7 +28,7 @@
       },
       "EFA": {
         "date": "2026-12-16",
-        "close": 95.67,
+        "close": 95.66999816894531,
         "change_pct": -0.16,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -6.02,
@@ -40,7 +40,7 @@
       },
       "GLD": {
         "date": "2026-12-16",
-        "close": 335.09,
+        "close": 335.0899963378906,
         "change_pct": -1.19,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -5.0,
@@ -52,7 +52,7 @@
       },
       "IEF": {
         "date": "2026-12-16",
-        "close": 91.79,
+        "close": 91.79000091552734,
         "change_pct": -0.41,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": 0.58,
@@ -64,19 +64,19 @@
       },
       "IWM": {
         "date": "2026-12-16",
-        "close": 258.54,
+        "close": 258.5400085449219,
         "change_pct": 0.77,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -5.1,
         "change_20d_pct": -3.91,
         "change_60d_pct": -9.98,
-        "average_20d": 268.143499,
+        "average_20d": 268.1435,
         "average_50d": 273.561601,
         "average_200d": 280.027551
       },
       "QQQ": {
         "date": "2026-12-16",
-        "close": 638.94,
+        "close": 638.9400024414062,
         "change_pct": 1.98,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -2.26,
@@ -88,19 +88,19 @@
       },
       "RSP": {
         "date": "2026-12-16",
-        "close": 208.96,
+        "close": 208.9600067138672,
         "change_pct": 0.73,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -4.26,
         "change_20d_pct": -3.15,
         "change_60d_pct": -1.8,
-        "average_20d": 214.782,
+        "average_20d": 214.782001,
         "average_50d": 216.132199,
         "average_200d": 210.2687
       },
       "SGOV": {
         "date": "2026-12-16",
-        "close": 100.58,
+        "close": 100.58000183105469,
         "change_pct": 0.01,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": 0.09,
@@ -112,31 +112,31 @@
       },
       "SMH": {
         "date": "2026-12-16",
-        "close": 432.29,
+        "close": 432.2900085449219,
         "change_pct": 5.54,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -0.8,
         "change_20d_pct": -6.04,
         "change_60d_pct": -28.84,
-        "average_20d": 435.876002,
+        "average_20d": 435.876003,
         "average_50d": 493.608001,
         "average_200d": 527.417701
       },
       "SPY": {
         "date": "2026-12-16",
-        "close": 696.15,
+        "close": 696.1500244140625,
         "change_pct": 1.1,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -3.95,
         "change_20d_pct": -4.95,
         "change_60d_pct": -9.99,
-        "average_20d": 718.062499,
-        "average_50d": 744.090794,
+        "average_20d": 718.0625,
+        "average_50d": 744.090795,
         "average_200d": 735.484099
       },
       "TLT": {
         "date": "2026-12-16",
-        "close": 81.64,
+        "close": 81.63999938964844,
         "change_pct": -0.84,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": 0.7,
@@ -148,19 +148,19 @@
       },
       "VTI": {
         "date": "2026-12-16",
-        "close": 343.82,
+        "close": 343.82000732421875,
         "change_pct": 1.05,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -3.95,
         "change_20d_pct": -4.54,
         "change_60d_pct": -9.82,
-        "average_20d": 354.2365,
+        "average_20d": 354.236501,
         "average_50d": 366.104,
         "average_200d": 362.534899
       },
       "XLB": {
         "date": "2026-12-16",
-        "close": 47.94,
+        "close": 47.939998626708984,
         "change_pct": -0.13,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -7.42,
@@ -172,7 +172,7 @@
       },
       "XLC": {
         "date": "2026-12-16",
-        "close": 108.8,
+        "close": 108.80000305175781,
         "change_pct": 0.73,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -2.28,
@@ -184,7 +184,7 @@
       },
       "XLE": {
         "date": "2026-12-16",
-        "close": 57.19,
+        "close": 57.189998626708984,
         "change_pct": 0.4,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -8.96,
@@ -196,7 +196,7 @@
       },
       "XLF": {
         "date": "2026-12-16",
-        "close": 53.17,
+        "close": 53.16999816894531,
         "change_pct": 0.68,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -5.39,
@@ -208,19 +208,19 @@
       },
       "XLI": {
         "date": "2026-12-16",
-        "close": 160.12,
+        "close": 160.1199951171875,
         "change_pct": 0.58,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -5.02,
         "change_20d_pct": -2.81,
         "change_60d_pct": -5.96,
-        "average_20d": 164.774501,
+        "average_20d": 164.7745,
         "average_50d": 166.5676,
         "average_200d": 172.4794
       },
       "XLK": {
         "date": "2026-12-16",
-        "close": 156.54,
+        "close": 156.5399932861328,
         "change_pct": 2.99,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -2.69,
@@ -232,7 +232,7 @@
       },
       "XLP": {
         "date": "2026-12-16",
-        "close": 87.72,
+        "close": 87.72000122070312,
         "change_pct": -0.2,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -4.02,
@@ -244,7 +244,7 @@
       },
       "XLRE": {
         "date": "2026-12-16",
-        "close": 43.76,
+        "close": 43.7599983215332,
         "change_pct": 0.57,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -1.0,
@@ -256,7 +256,7 @@
       },
       "XLU": {
         "date": "2026-12-16",
-        "close": 41.96,
+        "close": 41.959999084472656,
         "change_pct": 0.17,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -4.03,
@@ -268,7 +268,7 @@
       },
       "XLV": {
         "date": "2026-12-16",
-        "close": 176.34,
+        "close": 176.33999633789062,
         "change_pct": 0.26,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -4.06,
@@ -280,7 +280,7 @@
       },
       "XLY": {
         "date": "2026-12-16",
-        "close": 113.33,
+        "close": 113.33000183105469,
         "change_pct": -0.29,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -2.9,
