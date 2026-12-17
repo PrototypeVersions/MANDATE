@@ -1362,5 +1362,25 @@
     "orders": [],
     "first_seen_utc": "2026-12-17T13:10:35+00:00",
     "status": "recorded"
+  },
+  {
+    "id": "crypto-20261217-2210",
+    "portfolio": "crypto",
+    "decided_at_utc": "2026-12-17T22:10:00+00:00",
+    "model": "Claude",
+    "summary": "No orders today: bitcoin bounced about 4-5% on Thursday to roughly $45,500-$46,100 as chip shares rallied, but that is still about 9-10% below its 20-day average and the US bitcoin funds have not reported a day of money coming in since 9 December, so neither half of the first buy-back step is met an",
+    "thesis": "Where the account stands. The account is $988.30 in cash and holds no coins, 1.2% below its $1,000 start. The plain $1,000 bitcoin holding it is measured against was worth $594.94 at the last price of 16 December ($43,982), so the account is about $393 ahead of simply holding bitcoin. All of that lead comes from being out of the market since 14 November.\n\nWhat happened. Bitcoin touched about $42,450 on Coinbase during Wednesday, its lowest level since February 2024, then recovered. It was about $45,540 on Coinbase around 13:00 UTC on Thursday, up about 4% over 24 hours, and about $46,100 by the US afternoon, up about 5%. The other coins rose more: ether to about $1,440-$1,490, solana to about $57-58 and XRP to about $0.77-0.79. Most of the forced closing of borrowed bets over the day was on bets that prices would fall, which adds to a quick bounce but says little about what comes next. The lift came from outside crypto: chip shares jumped about 6% after reports that the US may allow more chip sales to China, and the Bank of England kept its rate at 4% (though four of nine members wanted a rise). The pressure from last week's US rate rise and high US borrowing costs has not gone away, and two large banks were reported to have cut their 2027 bitcoin price targets. Market sentiment is still at extreme fear (an index reading of 8 out of 100, after 5 on Tuesday). The Bank of Japan announces its rate decision on Friday.\n\nThe funds. The US spot bitcoin funds lost a net $778 million over the four trading days to 15 December, and reports today still describe money leaving. I could not find a daily figure for 16 December before writing this. The two days of money coming in that the plan needs have not appeared since 9 December.\n\nThe trend. Bitcoin's last price of 16 December ($43,982) was 13% below its 20-day average ($50,638), 29% below its 50-day ($62,193) and 37% below its 200-day ($69,267). It was down 6% over five days and 27% over 20 days. Every other watched coin is also below all three of its averages. Even at today's higher price near $46,000, bitcoin is about 9% under its 20-day average. Under the plan this is the lowest band, at its bottom while bitcoin is clearly below its 200-day average: 0% invested.\n\nWhy not buy. A one-day bounce inside a downtrend is exactly what the plan says not to chase; similar jumps in late November and to $51,000 on 9 December both faded. The first buy-back step needs bitcoin to end two full UTC days above its 20-day average and money coming into the funds on at least two trading days. Neither is close. No other coin has a specific reason to be bought; today's larger gains in ether and the smaller coins are the usual pattern of them moving with bitcoin, only more so. This view is wrong if bitcoin ends two UTC days in a row above its 20-day average (probably somewhere around $47,000-$50,000 over the next one to two weeks as that average keeps falling) while the funds take in money on at least two trading days; then the first step of about 10% of the account is bought, most likely in bitcoin alone.",
+    "risks": "Staying in cash means missing a sharp rebound if today's bounce is the start of one. Sentiment is at extreme fear and bitcoin is at its lowest in nearly three years, conditions that have sometimes marked the end of big falls, and the bounce from about $42,450 is already more than 8%. If it keeps going, any buying will be at a higher price and the lead over the bitcoin benchmark will shrink. The opposite risk is that the two-day rule triggers on a rebound that later fades and the first small purchase loses money. The fund figures for 16 December were not found, and price quotes today differ by several hundred dollars depending on time and exchange; the plan relies on the Coinbase daily prices in the project's own data, so this does not change the decision.",
+    "strategy_change": "",
+    "sources": [
+      "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026",
+      "https://www.tokenpost.com/news/investing/77736",
+      "https://fortune.com/article/price-of-bitcoin-12-17-2026",
+      "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026",
+      "https://forklog.com/en/bitcoin-falls-below-44000-amid-dollar-strength"
+    ],
+    "orders": [],
+    "first_seen_utc": "2026-12-17T22:10:50+00:00",
+    "status": "recorded"
   }
 ]
