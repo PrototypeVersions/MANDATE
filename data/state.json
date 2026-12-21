@@ -80,28 +80,28 @@
           "units": 1.52440305912162,
           "cost": 330.33,
           "opened": "2026-12-10",
-          "price": 215.0399932861328,
-          "price_date": "2026-12-18",
-          "value": 327.81
+          "price": 214.7899932861328,
+          "price_date": "2026-12-21",
+          "value": 327.43
         },
         "SPY": {
           "units": 0.3758775686768598,
           "cost": 270.27,
           "opened": "2026-12-10",
-          "price": 727.3900146484375,
-          "price_date": "2026-12-18",
-          "value": 273.41
+          "price": 731.47998046875,
+          "price_date": "2026-12-21",
+          "value": 274.95
         }
       },
-      "last_bar_date": "2026-12-18",
+      "last_bar_date": "2026-12-21",
       "benchmark": {
         "symbol": "SPY",
         "units": 1.3161185033100382,
         "start_date": "2026-11-11",
         "start_price": 759.81
       },
-      "equity": 964.74,
-      "benchmark_value": 957.33
+      "equity": 965.89,
+      "benchmark_value": 962.71
     },
     "crypto": {
       "starting_cash": 1000,
