@@ -1478,5 +1478,23 @@
     "orders": [],
     "first_seen_utc": "2026-12-21T13:10:22+00:00",
     "status": "recorded"
+  },
+  {
+    "id": "crypto-20261221-2209",
+    "portfolio": "crypto",
+    "decided_at_utc": "2026-12-21T22:09:00+00:00",
+    "model": "Claude",
+    "summary": "No orders today: bitcoin slipped back to about $45,100 on Monday, roughly 6% below its 20-day average of about $47,900 and far below its 50-day average of about $59,600, and the US bitcoin funds have reported only one day of money coming in (18 December), so the first buy-back step is not met and th",
+    "thesis": "Bitcoin's weekend rise topped out near $47,400 on Saturday and faded. Its last price of 20 December was $46,403, below its 20-day average ($47,902), its 50-day average ($59,599) and its 200-day average ($68,809). On Monday it fell further, to a low near $44,600 and about $45,100 in the afternoon UTC. So bitcoin has not ended a single UTC day above its 20-day average, and the plan's first step back in (about 10% of the account) needs two in a row plus money flowing into the US bitcoin funds on at least two trading days. On the funds side, the week to 18 December saw about $902 million leave, with 18 December (+$12.6 million) the only day of money coming in; Monday's figure is not yet published. One positive sign: Strategy, the largest corporate holder, tripled its weekly purchase to 1,500 bitcoin, but it paid for that by selling its own shares, and one buyer's purchases are not the broad demand the plan asks for. Ether ($1,540) and several smaller coins have ended recent days slightly above their own 20-day averages, but the plan buys other coins only with their own reason and while bitcoin's trend supports holding anything, and they remain well below their 50-day averages. The rules from the November review say to wait for the short trend to turn rather than buy bounces inside a downtrend, and this week's pattern (a jump on Saturday, given back by Monday) is the same one that faded twice in November. The account stays at $988.30 in cash; the same $1,000 held in bitcoin is worth about $628. What would change this: two UTC days ending above the 20-day average (now near $47,900 and falling) together with two days of money coming into the US bitcoin funds would trigger a first buy of about $100 in bitcoin.",
+    "risks": "A quick rebound over the holiday week could leave the account in cash while bitcoin climbs, and the two-day confirmation means buying back higher than today. The 20-day average is falling, so it may be crossed soon with little change in price, and a crossing in thin holiday trading could be misleading. US inflation and growth figures on Wednesday 23 December and a large batch of bitcoin options expiring on 25 December could move the price sharply either way. Holding cash also means the account earns nothing on it here.",
+    "strategy_change": "",
+    "sources": [
+      "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/",
+      "https://fortune.com/article/price-of-bitcoin-12-21-2026/",
+      "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    ],
+    "orders": [],
+    "first_seen_utc": "2026-12-21T22:09:45+00:00",
+    "status": "recorded"
   }
 ]
