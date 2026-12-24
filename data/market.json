@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-24T06:03:06+00:00",
+  "as_of_utc": "2026-12-24T10:53:08+00:00",
   "prices": {
     "stocks": {
       "DIA": {
@@ -100,13 +100,13 @@
       },
       "SGOV": {
         "date": "2026-12-23",
-        "close": 100.33,
+        "close": 100.33000183105469,
         "change_pct": 0.03,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": -0.25,
         "change_20d_pct": -0.33,
         "change_60d_pct": -0.35,
-        "average_20d": 100.492,
+        "average_20d": 100.492001,
         "average_50d": 100.5466,
         "average_200d": 100.54605
       },
@@ -172,13 +172,13 @@
       },
       "XLC": {
         "date": "2026-12-23",
-        "close": 116.62,
+        "close": 116.62000274658203,
         "change_pct": 0.34,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": 7.19,
         "change_20d_pct": 11.65,
         "change_60d_pct": 4.62,
-        "average_20d": 110.631,
+        "average_20d": 110.631001,
         "average_50d": 107.6864,
         "average_200d": 111.2923
       },
@@ -244,7 +244,7 @@
       },
       "XLRE": {
         "date": "2026-12-23",
-        "close": 44.64,
+        "close": 44.63999938964844,
         "change_pct": 0.9,
         "source": "Yahoo Finance daily chart",
         "change_5d_pct": 2.01,
