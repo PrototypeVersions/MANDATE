@@ -1618,8 +1618,15 @@
         "side": "BUY",
         "symbol": "BTC",
         "reason": "Plan's first step back in from cash (about 10% of the account): two UTC days above the 20-day average and two days of money coming into the US bitcoin funds within the last five trading days. Sell if bitcoin ends two UTC days back below its 20-day average or any UTC day below $44,000.",
-        "status": "pending",
-        "usd": 100.0
+        "status": "filled",
+        "usd": 100.0,
+        "fill": {
+          "date": "2026-12-25",
+          "price": 49205.940675,
+          "units": 0.0020322749372985137,
+          "usd": 100.0,
+          "fee": 0.1
+        }
       }
     ],
     "first_seen_utc": "2026-12-24T22:10:36+00:00",
