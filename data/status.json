@@ -1,8 +1,8 @@
 {
-  "last_run_utc": "2026-12-28T12:21:31+00:00",
+  "last_run_utc": "2026-12-28T13:10:14+00:00",
   "ok": true,
   "errors": [],
   "warnings": [],
-  "decisions_recorded": 79,
-  "new_decisions_this_run": 0
+  "decisions_recorded": 80,
+  "new_decisions_this_run": 1
 }
