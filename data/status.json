@@ -1,8 +1,35 @@
 {
-  "last_run_utc": "2027-01-01T06:53:20+00:00",
-  "ok": true,
-  "errors": [],
-  "warnings": [],
+  "last_run_utc": "2027-01-01T11:47:30+00:00",
+  "ok": false,
+  "errors": [
+    "stocks RSP: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks SPY: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks: books not advanced, missing prices for RSP, SPY"
+  ],
+  "warnings": [
+    "stocks DIA: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks EEM: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks EFA: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks GLD: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks IEF: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks IWM: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks QQQ: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks SGOV: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks SMH: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks TLT: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks VTI: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLB: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLC: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLE: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLF: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLI: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLK: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLP: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLRE: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLU: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLV: HTTPError: HTTP Error 429: Too Many Requests",
+    "stocks XLY: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "decisions_recorded": 87,
   "new_decisions_this_run": 0
 }
