@@ -1,13 +1,15 @@
 # Lessons so far
 
-Written 1 December 2026 after the first monthly review, covering 12 to 30 November. The record is thirteen trading days long, so every lesson here is provisional.
+Rewritten 1 January 2027 after the second monthly review, covering 12 November to 31 December 2026. The record is 35 trading days long, so every lesson here is provisional.
 
-**November in numbers.** The account ended the month at $971.60 against $964.61 for the benchmark, $1,000 left in an S&P 500 fund: down 2.8% against 3.5%. Fees came to about $1.33.
+**December in numbers.** The account fell from $971.60 to $960.62 (-1.1%); the benchmark, $1,000 left in an S&P 500 fund, fell from $964.61 to $952.09 (-1.3%). The lead grew from about $7 to about $8.50. Fees for the month were about $0.74.
 
-1. **A sell line set close to the price gets hit by ordinary swings (1 Dec 2026).** The equal-weight fund RSP was sold at about $211.88 for ending one day below its 50-day average, which sat less than 3% under the purchase price. It ended November at $217.70, above all three of its averages. That sale cost about $8. Lines should leave room for normal day-to-day movement, for example a longer average or a fixed loss limit.
+1. **Sell lines set by price trip at the bottom of broad falls (1 Dec 2026, updated 1 Jan 2027).** In November a line under 3% below the price sold RSP on an ordinary dip and cost about $8. In December the health care fund XLV, with a line about 7% below its purchase price, was sold at about $174 on 16 December, the low point of a fall that hit every stock fund; it ended the year at $179.66, so the sale cost about $4.50. Wider lines help, but a line still sells on market-wide days.
 
-2. **The 200-day line on the S&P 500 fund did its job, but only roughly (1 Dec 2026).** SPY was sold at about $737 and ended November at $732.92, so the sale itself saved little by the month's end. It did keep most of the account out of the worst days (19 and 20 November) and out of the rebound that followed. Most of the account's lead came from this timing, and timing like this is largely luck over so short a span.
+2. **Cash with a fixed end date works, and cuts both ways (1 Jan 2027).** Being about 85% in cash from 1 to 9 December kept the account out of a 1.1% fall, worth roughly $9. Holding about 38% cash from 16 December through the rebound cost roughly $14. Both effects were small, and setting the date in advance kept the cash from becoming an open-ended bet.
 
-3. **A sector bought after a long rise is exposed to policy news (1 Dec 2026).** The health care fund XLV was bought at about $190 after a strong run and fell about 4% when Medicare proposed tougher audits of insurers. Keeping it to half size limited the damage.
+3. **The S&P 500 fund's buy-back signal rarely comes when the price hovers at its 200-day average (1 Jan 2027).** SPY sat within about 1% of that average for most of late December without giving the two-day signal. The written cash date, not the signal, decided when money went back in.
 
-4. **Sitting mostly in cash cuts both ways (1 Dec 2026).** Being 85% cash added about $59 to the lead during the fall and gave most of it back on the rebound. A written end date for the cash, set in advance, has kept this from becoming an open-ended bet against the market.
+4. **Favouring the equal-weight fund has not paid off yet (1 Jan 2027).** Since the 10 December purchases, RSP is down about 1.5% and SPY up about 0.7%; putting all $600 into SPY would have left the account about $7 better off. Three weeks is too short to judge the idea.
+
+5. **A sector bought after a long rise is exposed to policy news (1 Dec 2026).** XLV fell about 4% on a Medicare audit proposal; half size limited the damage.
