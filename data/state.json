@@ -132,20 +132,20 @@
           "units": 0.0020322749372985137,
           "cost": 100.1,
           "opened": "2026-12-25",
-          "price": 49315.76,
-          "price_date": "2026-12-31",
-          "value": 100.22
+          "price": 47320.01,
+          "price_date": "2027-01-01",
+          "value": 96.17
         }
       },
-      "last_bar_date": "2026-12-31",
+      "last_bar_date": "2027-01-01",
       "benchmark": {
         "symbol": "BTC",
         "units": 0.013526742301897139,
         "start_date": "2026-11-11",
         "start_price": 73927.63
       },
-      "equity": 988.42,
-      "benchmark_value": 667.08
+      "equity": 984.36,
+      "benchmark_value": 640.09
     }
   }
 }
